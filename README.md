@@ -247,7 +247,7 @@ A Pac-Man style game built with Python and Pygame, where each ghost uses a diffe
 - [Run the game](#run-the-game)
 - [Troubleshooting](#troubleshooting)
 
-## The story
+## Story behind the game
 
 Pac-Man wakes up inside a maze with no memory of how he got there. The corridors are lined with pellets, and the only way forward is to eat every one of them.
 
