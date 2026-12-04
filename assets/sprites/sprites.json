@@ -1,0 +1,9 @@
+{
+  "ghost": {
+    "eye_left": [0.34, 0.42],
+    "eye_right": [0.66, 0.42],
+    "eye_radius": 0.13,
+    "pupil_radius": 0.065,
+    "pupil_travel": 0.05
+  }
+}

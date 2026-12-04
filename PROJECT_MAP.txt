@@ -1,0 +1,114 @@
+IMPORTANT - CORE LOGIC
+ai\__init__.py - marks the AI package
+ai\base.py - defines the ghost brain interface
+ai\frightened.py - chooses moves for frightened ghosts
+ai\grid_graph.py - adapts the maze for graph search
+ai\interceptor.py - predicts and intercepts Pac-Man
+ai\player.py - provides player movement support
+ai\registry.py - registers and creates ghost brains
+ai\search\README.md - documents the search algorithm package
+ai\search\__init__.py - marks the search package
+ai\search\astar.py - finds a least-cost path with A*
+ai\search\bfs.py - finds a path with breadth-first search
+ai\search\brain.py - connects search algorithms to ghost movement
+ai\search\common.py - holds shared search results and path helpers
+ai\search\dfs.py - finds a path with depth-first search
+ai\search\min_queue.py - provides a stable priority queue for search
+ai\search\ucs.py - finds a least-cost path with uniform-cost search
+ai\stubs.py - contains simple fallback ghost brains
+engine\__init__.py - marks the engine package
+engine\checkpoints.py - generates and loads junction checkpoints
+engine\config.py - defines game and feature settings
+engine\game.py - advances game rules and adaptive ghost logic
+engine\house.py - provides ghost-house exit paths
+engine\markov.py - learns turns and predicts Pac-Man paths
+engine\maze.py - loads the maze and answers tile queries
+engine\metrics.py - computes maze distances and HUD measures
+engine\persistence.py - loads and saves learned history
+engine\state.py - stores mutable game and actor state
+engine\types.py - defines directions, statuses, and game events
+main.py - loads the game and starts the app
+SUPPORTING
+PROJECT_MAP.txt - maps every project file to its purpose
+README.md - explains setup, controls, features, and data
+conftest.py - sets up shared pytest configuration
+datalog\__init__.py - marks the session logging package
+datalog\session_logger.py - writes game sessions to CSV files
+maze\maze.txt - defines the active maze layout
+maze\maze_v2.txt - defines an alternate maze layout
+requirements.txt - lists Python package dependencies
+tests\__init__.py - tests a game feature
+tests\test_alerts.py - tests grid alert behavior
+tests\test_animation.py - tests actor animation
+tests\test_architecture.py - tests engine and GUI boundaries
+tests\test_assets.py - tests image asset handling
+tests\test_auto_difficulty.py - tests automatic difficulty changes
+tests\test_background.py - tests background drawing
+tests\test_brains.py - tests ghost brain behavior
+tests\test_checkpoints.py - tests checkpoint generation and lookup
+tests\test_collisions.py - tests actor collision rules
+tests\test_determinism.py - tests repeatable simulation
+tests\test_frightened.py - tests frightened ghost behavior
+tests\test_ghost_face.py - tests ghost face drawing
+tests\test_house.py - tests ghost-house movement
+tests\test_input_tracker.py - tests buffered direction input
+tests\test_interceptors.py - tests predictive interceptor ghosts
+tests\test_layout.py - tests responsive screen layout
+tests\test_logger.py - tests session logging
+tests\test_markov.py - tests Markov predictions
+tests\test_maze.py - tests maze parsing and invariants
+tests\test_metrics.py - tests distance and zone metrics
+tests\test_movement.py - tests actor movement
+tests\test_mud.py - tests weighted mud tiles
+tests\test_persistence.py - tests history file persistence
+tests\test_phases.py - tests game phase transitions
+tests\test_power.py - tests power pellet behavior
+tests\test_prediction_visuals.py - tests prediction display effects
+tests\test_replan.py - tests ghost path replanning
+tests\test_search.py - tests search results
+tests\test_search_algorithms.py - tests graph search algorithms
+tests\test_speed.py - tests actor speed settings
+tests\test_takeover.py - tests ghost takeover timing
+tests\test_turn_buffer.py - tests turn input buffering
+tools\check_log.py - checks session log files
+tools\check_maze.py - checks maze layout structure
+tools\export_background.py - exports a procedural background image
+tools\plan_timing.py - measures search planning time
+tools\search_demo.py - compares search strategies on maze paths
+tools\sim_balance.py - simulates ghost speed balance
+tools\simulate.py - runs a headless game simulation
+tools\sprite_preview.py - previews sprite image assets
+tools\text_play.py - runs a text-mode game
+GUI / DISPLAY ONLY
+gui\__init__.py - marks the GUI package
+gui\alerts.py - shows animated event text alerts
+gui\animation.py - interpolates actor movement
+gui\app.py - runs the pygame window and game loop
+gui\assets.py - loads and scales game images
+gui\background.py - draws maze backgrounds and guides
+gui\ghost_face.py - draws ghost facial details
+gui\hud.py - draws the information panel
+gui\input_tracker.py - tracks buffered direction input
+gui\layout.py - chooses window and panel geometry
+gui\music.py - plays and adjusts game music
+gui\phases.py - manages ready, running, and pause phases
+gui\prediction_visuals.py - draws prediction paths and markers
+gui\render.py - draws maze tiles and game actors
+gui\theme.py - defines display colors and styles
+DATA AND ASSETS
+assets\background_procedural.png - provides the background image
+assets\music\ATTRIBUTION.txt - records the music asset attribution
+assets\music\chiptune-loop.wav - provides the game music loop
+assets\sprites\README.txt - describes the sprite image assets
+assets\sprites\ghost_blinky.png - shows Blinky sprite
+assets\sprites\ghost_clyde.png - shows Clyde sprite
+assets\sprites\ghost_inky.png - shows Inky sprite
+assets\sprites\ghost_pinky.png - shows Pinky sprite
+assets\sprites\ghost_scared.png - shows frightened ghost sprite
+assets\sprites\ghost_scared_flash.png - shows flashing frightened ghost sprite
+assets\sprites\ghost_white.png - shows white interceptor ghost sprite
+assets\sprites\sprites.json - maps sprite names to image files
+data\checkpoints.json - stores generated maze checkpoints
+data\markov_history.bak - backs up learned player history
+data\markov_history.json - stores learned player movement history
+data\markov_history_old.json - keeps an older learned history copy

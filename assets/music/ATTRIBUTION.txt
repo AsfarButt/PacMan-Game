@@ -1,0 +1,6 @@
+Track: Chiptune Chops (chiptune-loop.wav)
+Author: Eldritch Grim
+Source: https://opengameart.org/content/chiptune-chops
+License: CC0 1.0 Universal; attribution is not required.
+
+The track is a short loop from the original OpenGameArt submission.
